@@ -17,10 +17,10 @@
   "devDependencies": {
     "eslint": "3.19.0",
     "eslint-plugin-header": "2.0",
-    "serverless": "1.29.2",
+    "serverless": "4.29.0",
     "serverless-openwhisk": "0.14.0",
     "serverless-webpack": "4.3.0",
-    "webpack": "4.0.1"
+    "webpack": "5.104.0"
   },
   "eslintConfig": {
     "extends": "../../.eslintrc.js"
